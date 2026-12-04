@@ -46,6 +46,6 @@
     "devDependencies": {
         "jest": "^30.5.2",
         "prettier": "^3.10.1",
-        "puppeteer-core": "^25.18.1"
+        "puppeteer-core": "^25.19.0"
     }
 }
